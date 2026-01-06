@@ -14,21 +14,26 @@ public class Questions {
 
     }
     public int getNumber_question() {
+
         return number_question;
     }
     public void setNumber_question (int number_question){
+
         this.number_question = number_question;
     }
     public String getQuestion(){
         return question;
     }
     public void setQuestion(String question) {
+
         this.question = question;
     }
     public String getAnswer() {
+
         return answer;
     }
     public void setAnswer(String answer) {
+
         this.answer=answer;
     }
     public String toString() {

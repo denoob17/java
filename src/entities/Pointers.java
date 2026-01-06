@@ -36,4 +36,18 @@ public class Pointers {
                 ", points=" + points +
                 '}';
     }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+
+        Pointers that = (Pointers) o;
+        return studentId == that.studentId;
+    }
+
+    @Override
+    public int hashCode() {
+        return studentId;
+    }
 }
